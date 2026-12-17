@@ -1,0 +1,2 @@
+# Verbatim source captures preserve upstream whitespace.
+03_Sources/*.md whitespace=-trailing-space
